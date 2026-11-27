@@ -7,7 +7,7 @@ Here is the dashboard:
 The powerfull External AI Service:
 <img width="923" height="284" alt="image" src="https://github.com/user-attachments/assets/df3381f1-facd-4f8b-a61e-1bd0508a86ba" />
 
-Tunr complex notes into Easy with Simplifier
+Turn complex notes into Easy with Simplifier
 <img width="959" height="398" alt="image" src="https://github.com/user-attachments/assets/81e8ca6b-2815-4f3c-a7b9-72675e384bc0" />
 
 Track your Progress on each topics:
